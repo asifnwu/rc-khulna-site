@@ -1,0 +1,23 @@
+name: Update notices
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest BOU notices
+        run: python3 update_notices.py
+      - name: Save if changed
+        run: |
+          git config user.name "notice-bot"
+          git config user.email "notice-bot@users.noreply.github.com"
+          git add notices.json
+          git diff --cached --quiet || (git commit -m "Update notices" && git push)
