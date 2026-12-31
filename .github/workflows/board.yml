@@ -1,0 +1,33 @@
+name: update-board
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update_board.py
+      - if: always()
+        run: |
+          [ -f board.json ] || exit 0
+          git config user.name bot
+          git config user.email bot@users.noreply.github.com
+          git add board.json
+          git diff --cached --quiet || (git commit -m "নোটিশ আপডেট" && git push)
+      - if: always()
+        uses: actions/configure-pages@v5
+      - if: always()
+        uses: actions/upload-pages-artifact@v3
+        with: {path: .}
+      - if: always()
+        uses: actions/deploy-pages@v4
