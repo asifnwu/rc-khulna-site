@@ -223,9 +223,8 @@ header{box-shadow:0 10px 28px rgba(29,63,143,.28)}
 <a href="#gal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4"/><circle cx="16" cy="9" r="1.500"/></svg><span>ফটো<br>গ্যালারি</span></a>
 </nav></section>
 
+<h2 class="gh">📸 আমাদের কার্যক্রম</h2><section class="gal" id="gal" hidden aria-label="আমাদের কার্যক্রম">
 <h2 class="gh">📸 আমাদের কার্যক্রম</h2>
-<video src="karjokrom-video.mp4#t=0.5" controls preload="metadata" playsinline style="display:block;width:100%;aspect-ratio:1/1;max-height:70vh;background:#000;border-radius:12px;margin:0 0 12px"></video>
-<section class="gal" id="gal" hidden aria-label="আমাদের কার্যক্রম">
 
 <div class="sl" id="sl"><div class="st" id="st"></div><button class="ar l" id="sprev" aria-label="আগের ছবি">‹</button><button class="ar r" id="snext" aria-label="পরের ছবি">›</button><div class="dots" id="dots"></div></div>
 <details class="arch"><summary>🗂️ সব ছবি দেখুন (আর্কাইভ)</summary><div id="arch"></div></details>
@@ -376,7 +375,7 @@ d.showModal();};})();</script>
   var lb=document.getElementById("lb"),li=document.getElementById("li"),lc=document.getElementById("lc");
   function bn(d){try{return new Date(d+"T00:00:00").toLocaleDateString("bn-BD",{day:"numeric",month:"long",year:"numeric"});}catch(e){return "";}}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
-  var all=[],cur=0,timer=null,idx=0,slides=[];
+  var all=[],cur=0,timer=null,idx=0,slides=[],vid=null;
   fetch("photos.json?v="+Date.now(),{cache:"no-store"})
     .then(function(r){if(!r.ok)throw 0;return r.json();})
     .then(function(d){
@@ -404,9 +403,13 @@ d.showModal();};})();</script>
         });
         w.appendChild(h);w.appendChild(g);arch.appendChild(w);
       });
+      var vs=el("div","sd vsd"),v=document.createElement("video");
+      v.src="karjokrom-video.mp4#t=0.5";v.controls=true;v.preload="metadata";v.setAttribute("playsinline","");
+      vs.appendChild(v);st.insertBefore(vs,st.firstChild);dots.appendChild(el("i"));slides.unshift(null);
+      vid=v;st.scrollLeft=0;
       mark();start();
     }).catch(function(){});
-  function mark(){var n=dots.children;for(var i=0;i<n.length;i++)n[i].className=i===idx?"on":"";}
+  function mark(){if(vid&&idx!==0)vid.pause();var n=dots.children;for(var i=0;i<n.length;i++)n[i].className=i===idx?"on":"";}
   function go(i){
     if(!slides.length)return;
     idx=(i+slides.length)%slides.length;
@@ -420,7 +423,7 @@ d.showModal();};})();</script>
   document.getElementById("snext").onclick=function(){go(idx+1);restart();};
   function start(){
     if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-    stop();timer=setInterval(function(){if(!lb.classList.contains("on"))go(idx+1);},4500);
+    stop();timer=setInterval(function(){if(!lb.classList.contains("on")&&!(vid&&!vid.paused))go(idx+1);},4500);
   }
   function stop(){if(timer){clearInterval(timer);timer=null;}}
   function restart(){stop();start();}
@@ -586,5 +589,6 @@ header .clk small{font-size:.6rem;line-height:1.5}
 header #cd{margin-top:2px;padding-top:2px;white-space:pre-line}
 </style>
 <style>.pg .pl{color:#005A9C;font-weight:700}.pg .pv{color:#5D9253;font-weight:600}</style>
+<style>.sl .vsd video{width:100%;height:calc(100% - 28px);object-fit:contain;background:#000;display:block}.sl .dots{pointer-events:none}</style>
 </body>
 </html>
