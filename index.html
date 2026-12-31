@@ -409,7 +409,7 @@ d.showModal();};})();</script>
       vid=v;st.scrollLeft=0;
       mark();start();
     }).catch(function(){});
-  function mark(){if(vid&&idx!==0)vid.pause();var n=dots.children;for(var i=0;i<n.length;i++)n[i].className=i===idx?"on":"";}
+  function mark(){if(vid&&idx!==0)vid.pause();var sb=document.getElementById("sl");sb.classList.toggle("onv",!!vid&&idx===0);var n=dots.children;for(var i=0;i<n.length;i++)n[i].className=i===idx?"on":"";}
   function go(i){
     if(!slides.length)return;
     idx=(i+slides.length)%slides.length;
@@ -589,6 +589,6 @@ header .clk small{font-size:.6rem;line-height:1.5}
 header #cd{margin-top:2px;padding-top:2px;white-space:pre-line}
 </style>
 <style>.pg .pl{color:#005A9C;font-weight:700}.pg .pv{color:#5D9253;font-weight:600}</style>
-<style>.sl .vsd video{width:100%;height:calc(100% - 28px);object-fit:contain;background:#000;display:block}.sl .dots{pointer-events:none}</style>
+<style>.sl .vsd video{width:100%;height:100%;object-fit:cover;object-position:50% 60%;background:#000;display:block}.sl .vsd video:fullscreen{object-fit:contain}.sl .dots{pointer-events:none}.sl .vsd video{position:absolute;inset:0}.sl.onv .dots{top:10px;bottom:auto}</style>
 </body>
 </html>
