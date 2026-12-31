@@ -449,12 +449,6 @@ g.insertBefore(gv,g.firstChild);document.querySelectorAll("#st video").forEach(f
 })();
 </script>
 <script>
-document.querySelector('.hubg a[href="#nbd"]').addEventListener("click",function(){
-  var n=document.getElementById("nbd");n.open=true;
-  var l=n.querySelector(".nl");if(l)l.closest("details").open=true;
-});
-</script>
-<script>
 (function(){
   var box=document.querySelector(".offs");
   if(!box||!window.HTMLDialogElement)return;
@@ -533,7 +527,7 @@ dialog.offpop .av,dialog.offpop .av.photo{border-color:#8e6bbf!important}
     body.innerHTML="";head.textContent=a.textContent.trim();
     var sp=a.querySelector("span");if(sp)head.textContent=sp.innerHTML.replace(/<br\s*\/?>/g," ");
     if(h==="#programs"){table();go("#programs","বিস্তারিত দেখুন");}
-    else if(h==="#nbd"){if(!copy(document.querySelector(".nbp .nl")))text("এখন কোনো নোটিশ নেই।");}
+    else if(h==="#nbd"){var o=document.createElement("ol");o.className="popn";var seen={};Array.from(document.querySelectorAll(".tt .tg:not([aria-hidden]) a")).map(function(x){return{url:x.getAttribute("href"),title:x.textContent};}).concat(window.flashOld||[]).forEach(function(x){if(seen[x.url]||!/^https?:\/\//.test(x.url))return;seen[x.url]=1;var li=document.createElement("li"),n=document.createElement("a");n.href=x.url;n.target="_blank";n.rel="noopener";n.textContent=x.title;li.appendChild(n);o.appendChild(li);});if(o.children.length)body.appendChild(o);else text("এখন কোনো নোটিশ নেই।");}
     else if(h==="#contact"){var c=document.getElementById("contact");copy(c&&c.nextElementSibling);go("tel:02478844351","📞 কল করুন");}
     else if(/Admission/.test(h)){text("ভর্তির ন্যূনতম যোগ্যতা নিচে দেওয়া হলো।");table();go(h,"অনলাইনে ভর্তির সাইটে যান");}
     else{text("সর্বশেষ তথ্য বাউবির অফিসিয়াল ওয়েবসাইটে পাওয়া যাবে।");go(h,"অফিসিয়াল সাইটে যান");}
@@ -642,9 +636,10 @@ header .clk>div[data-s=noon]{background:linear-gradient(180deg,rgba(0,90,185,.52
 header .clk>div[data-s=dusk]{background:linear-gradient(180deg,rgba(110,35,110,.48),rgba(235,100,35,.42))}
 header .clk>div[data-s=night]{background:linear-gradient(180deg,rgba(4,8,30,.62),rgba(30,40,95,.38))}
 header .clk>div{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}</style>
-<style>.bl{max-height:60vh;overflow-y:auto;margin:0;padding-left:18px;text-align:left}.bl li{margin:8px 0}.bl small{display:block;opacity:.7}</style>
+<style>.bl{max-height:60vh;overflow-y:auto;margin:0;padding-left:18px;text-align:left}.bl li{margin:8px 0}.bl small{display:block;opacity:.7}.popn{margin:0;padding-left:26px;text-align:left}.popn li{margin:12px 0;line-height:1.55}</style>
 <script>
 fetch("board.json?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+  window.flashOld=d.flash||[];
   document.querySelectorAll("#nbd details[data-cat]").forEach(function(box){
     var ul=box.querySelector(".bl");ul.textContent="";
     (d.cats[box.dataset.cat]||[]).forEach(function(x){

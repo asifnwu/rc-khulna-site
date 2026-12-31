@@ -37,7 +37,13 @@ def main():
     except FileNotFoundError:
         data = {"cats": {}, "complete": []}
     failed = []
-    before = json.dumps(data["cats"], sort_keys=True)
+    before = json.dumps([data["cats"], data.get("flash")], sort_keys=True)
+    try:   # ফ্ল্যাশ নিউজ আর্কাইভ: নতুনগুলো ওপরে, পুরোনো মোছে না
+        now = json.load(open("notices.json", encoding="utf-8"))["items"]
+        seen = {x["url"] for x in now}
+        data["flash"] = now + [x for x in data.get("flash", []) if x["url"] not in seen]
+    except Exception as e:
+        failed.append(f"notices.json: {e}")
     for cat in CATS:
         items = {x["url"]: x for x in data["cats"].get(cat, [])}
         full = cat not in data["complete"]   # প্রথমবার সব পাতা
@@ -55,7 +61,7 @@ def main():
             failed.append(f"{cat}: {e}")
         data["cats"][cat] = sorted(items.values(), key=lambda x: x["date"], reverse=True)
         print(cat, len(items))
-    if json.dumps(data["cats"], sort_keys=True) != before:   # বদল না হলে নতুন commit নয়
+    if json.dumps([data["cats"], data.get("flash")], sort_keys=True) != before:   # বদল না হলে নতুন commit নয়
         data["updated"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
         json.dump(data, open("board.json", "w", encoding="utf-8"), ensure_ascii=False)
     if failed: raise SystemExit("; ".join(failed))
