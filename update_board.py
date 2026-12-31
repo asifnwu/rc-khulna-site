@@ -1,5 +1,5 @@
 """বাউবির ৪টি নোটিশ বিভাগের সব পাতা পড়ে board.json বানায়।"""
-import json, re, time, html, datetime, urllib.request
+import json, re, time, html, datetime, subprocess, urllib.request
 from urllib.parse import urljoin
 
 CATS = ["Admission", "Registration", "Examination", "Result"]
@@ -31,6 +31,20 @@ def parse(page, url):
                         "date": date_of(" ".join(cells[2:]))})
     return out
 
+def history():
+    """notices.json-এর আগের সংস্করণগুলো থেকে পুরোনো ফ্ল্যাশ নিউজ (নতুনটা আগে)।"""
+    git = lambda *a: subprocess.run(["git", *a], capture_output=True, check=True, encoding="utf-8").stdout
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":
+        git("fetch", "--unshallow")
+    old = {}
+    for h in git("log", "--format=%H", "--", "notices.json").split():
+        try:
+            for x in json.loads(git("show", f"{h}:notices.json"))["items"]:
+                old.setdefault(x["url"], x)
+        except Exception:
+            pass
+    return list(old.values())
+
 def main():
     try:
         data = json.load(open("board.json", encoding="utf-8"))
@@ -38,6 +52,13 @@ def main():
         data = {"cats": {}, "complete": []}
     failed = []
     before = json.dumps([data["cats"], data.get("flash")], sort_keys=True)
+    if not data.get("seeded"):   # একবারই
+        try:
+            have = {x["url"] for x in data.get("flash", [])}
+            data["flash"] = data.get("flash", []) + [x for x in history() if x["url"] not in have]
+            data["seeded"] = True
+        except Exception as e:
+            failed.append(f"history: {e}")
     try:   # ফ্ল্যাশ নিউজ আর্কাইভ: নতুনগুলো ওপরে, পুরোনো মোছে না
         now = json.load(open("notices.json", encoding="utf-8"))["items"]
         seen = {x["url"] for x in now}
