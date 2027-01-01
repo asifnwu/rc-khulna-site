@@ -55,7 +55,7 @@ def main():
     if os.path.isdir(ROOT):
         for name in sorted(os.listdir(ROOT), reverse=True):
             folder = os.path.join(ROOT, name)
-            if not os.path.isdir(folder):
+            if name == "_slider" or not os.path.isdir(folder):
                 continue
             files = sorted(f for f in os.listdir(folder) if f.lower().endswith(EXT))
             if not files:
@@ -70,7 +70,11 @@ def main():
                 "photos": [ROOT + "/" + name + "/" + f for f in files],
             })
     events.sort(key=lambda e: e["date"] or e["folder"], reverse=True)
-    data = {"events": events}
+    sdir = os.path.join(ROOT, "_slider")
+    slider = sorted(f for f in os.listdir(sdir) if f.lower().endswith(EXT)) if os.path.isdir(sdir) else []
+    for f in slider:
+        shrink(os.path.join(sdir, f))
+    data = {"events": events, "slider": [ROOT + "/_slider/" + f for f in slider]}
     old = None
     if os.path.exists(OUT):
         try:

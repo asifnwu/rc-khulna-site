@@ -367,5 +367,11 @@
         "images/gallery/2026-07-08-event-01/014.jpg"
       ]
     }
+  ],
+  "slider": [
+    "images/gallery/_slider/1-01-banner.jpg",
+    "images/gallery/_slider/1-02-wreath.jpg",
+    "images/gallery/_slider/2-01-wreath.jpg",
+    "images/gallery/_slider/2-02-flag.jpg"
   ]
 }

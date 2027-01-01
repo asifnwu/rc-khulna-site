@@ -375,7 +375,7 @@ g.insertBefore(gv,g.firstChild);document.querySelectorAll("#st video").forEach(f
   var sec=document.getElementById("gal");if(!sec)return;
   var st=document.getElementById("st"),dots=document.getElementById("dots"),arch=document.getElementById("arch");
   var lb=document.getElementById("lb"),li=document.getElementById("li"),lc=document.getElementById("lc");
-  function bn(d){try{return new Date(d+"T00:00:00").toLocaleDateString("bn-BD",{day:"numeric",month:"long",year:"numeric"});}catch(e){return "";}}
+  function bn(d){if(!d)return "";try{return new Date(d+"T00:00:00").toLocaleDateString("bn-BD",{day:"numeric",month:"long",year:"numeric"});}catch(e){return "";}}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   var all=[],cur=0,timer=null,idx=0,slides=[],vid=null;
   fetch("photos.json?v="+Date.now(),{cache:"no-store"})
@@ -385,13 +385,13 @@ g.insertBefore(gv,g.firstChild);document.querySelectorAll("#st video").forEach(f
       if(!ev.length)return;
       ev.forEach(function(e){e.photos.forEach(function(p){all.push({src:p,title:e.title,date:e.date});});});
       sec.hidden=false;
-      slides=all.slice(0,12);
+      var base=all.length;if(d.slider){d.slider.forEach(function(p){all.push({src:p,title:"আমাদের কার্যক্রম",date:""});});slides=all.slice(base);}else{base=0;slides=all.slice(0,12);}
       slides.forEach(function(p,i){
         var s=el("div","sd"),im=document.createElement("img");
         im.src=p.src;im.alt=p.title;im.loading=i?"lazy":"eager";im.decoding="async";
         var c=el("div","cap"),b=el("b",null,p.title),m=el("small",null,bn(p.date));
         c.appendChild(b);c.appendChild(m);s.appendChild(im);s.appendChild(c);
-        s.addEventListener("click",function(){openLb(i);});
+        s.addEventListener("click",function(){openLb(base+i);});
         st.appendChild(s);dots.appendChild(el("i"));
       });
       ev.forEach(function(e){
