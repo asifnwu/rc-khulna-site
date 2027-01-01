@@ -1,12 +1,370 @@
 {
   "events": [
     {
-      "folder": "2026-12-16-victory-day (ফাইল: 01-banner.jpg, 02-wreath.jpg, title.txt)",
+      "folder": "2027-01-01-event-01",
+      "date": "2027-01-01",
+      "title": "০১.০১.২০২৭ তারিখ ইংরেজি নববর্ষ ২০২৭ উপলক্ষে আঞ্চলিক পরিচালকের শুভেচ্ছা ও ফুল প্রদান",
+      "photos": [
+        "images/gallery/2027-01-01-event-01/001.jpg",
+        "images/gallery/2027-01-01-event-01/002.jpg",
+        "images/gallery/2027-01-01-event-01/003.jpg",
+        "images/gallery/2027-01-01-event-01/004.jpg",
+        "images/gallery/2027-01-01-event-01/005.jpg",
+        "images/gallery/2027-01-01-event-01/006.jpg",
+        "images/gallery/2027-01-01-event-01/007.jpg",
+        "images/gallery/2027-01-01-event-01/008.jpg",
+        "images/gallery/2027-01-01-event-01/009.jpg",
+        "images/gallery/2027-01-01-event-01/010.jpg",
+        "images/gallery/2027-01-01-event-01/011.jpg",
+        "images/gallery/2027-01-01-event-01/012.jpg",
+        "images/gallery/2027-01-01-event-01/013.jpg",
+        "images/gallery/2027-01-01-event-01/014.jpg",
+        "images/gallery/2027-01-01-event-01/015.jpg",
+        "images/gallery/2027-01-01-event-01/016.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-18-event-05",
+      "date": "2026-12-18",
+      "title": "১৬ ডিসেম্বর ২০২৬ বিজয় দিবস – ১৬ ডিসেম্বর ২০২৬ বিজয় দিবস, সাতক্ষীরা",
+      "photos": [
+        "images/gallery/2026-12-18-event-05/001.jpg",
+        "images/gallery/2026-12-18-event-05/002.jpg",
+        "images/gallery/2026-12-18-event-05/003.jpg",
+        "images/gallery/2026-12-18-event-05/004.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-18-event-04",
+      "date": "2026-12-18",
+      "title": "১৬ ডিসেম্বর ২০২৬ বিজয় দিবস – ১৬ ডিসেম্বর ২০২৬ বিজয় দিবস, শরণখোলা",
+      "photos": [
+        "images/gallery/2026-12-18-event-04/001.jpg",
+        "images/gallery/2026-12-18-event-04/002.jpg",
+        "images/gallery/2026-12-18-event-04/003.jpg",
+        "images/gallery/2026-12-18-event-04/004.jpg",
+        "images/gallery/2026-12-18-event-04/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-18-event-03",
+      "date": "2026-12-18",
+      "title": "১৬ ডিসেম্বর ২০২৬ বিজয় দিবস – ১৬ ডিসেম্বর ২০২৬ বিজয় দিবস, বাগেরহাট",
+      "photos": [
+        "images/gallery/2026-12-18-event-03/001.jpg",
+        "images/gallery/2026-12-18-event-03/002.jpg",
+        "images/gallery/2026-12-18-event-03/003.jpg",
+        "images/gallery/2026-12-18-event-03/004.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-18-event-02",
+      "date": "2026-12-18",
+      "title": "১৬ ডিসেম্বর ২০২৬ বিজয় দিবস – ১৬ ডিসেম্বর ২০২৬ বিজয় দিবস, পাইকগাছা",
+      "photos": [
+        "images/gallery/2026-12-18-event-02/001.jpg",
+        "images/gallery/2026-12-18-event-02/002.jpg",
+        "images/gallery/2026-12-18-event-02/003.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-18-event-01",
+      "date": "2026-12-18",
+      "title": "১৬ ডিসেম্বর ২০২৬ বিজয় দিবস – ১৬ ডিসেম্বর ২০২৬ বিজয় দিবস, খুলনা",
+      "photos": [
+        "images/gallery/2026-12-18-event-01/001.jpg",
+        "images/gallery/2026-12-18-event-01/002.jpg",
+        "images/gallery/2026-12-18-event-01/003.jpg",
+        "images/gallery/2026-12-18-event-01/004.jpg",
+        "images/gallery/2026-12-18-event-01/005.jpg",
+        "images/gallery/2026-12-18-event-01/006.jpg",
+        "images/gallery/2026-12-18-event-01/007.jpg",
+        "images/gallery/2026-12-18-event-01/008.jpg",
+        "images/gallery/2026-12-18-event-01/009.jpg",
+        "images/gallery/2026-12-18-event-01/010.jpg",
+        "images/gallery/2026-12-18-event-01/011.jpg",
+        "images/gallery/2026-12-18-event-01/012.jpg",
+        "images/gallery/2026-12-18-event-01/013.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-16-victory-day",
       "date": "2026-12-16",
       "title": "মহান বিজয় দিবস",
       "photos": [
-        "images/gallery/2026-12-16-victory-day (ফাইল: 01-banner.jpg, 02-wreath.jpg, title.txt)/01-banner.jpg",
-        "images/gallery/2026-12-16-victory-day (ফাইল: 01-banner.jpg, 02-wreath.jpg, title.txt)/02-wreath.jpg"
+        "images/gallery/2026-12-16-victory-day/01-banner.jpg",
+        "images/gallery/2026-12-16-victory-day/02-wreath.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-15-event-05",
+      "date": "2026-12-15",
+      "title": "১৪ ডিসেম্বর, ২০২৬ শহিদ বুদ্ধিজীবী দিবস আরসি খুলনা – ১৪-১২-২৬ শহিদ বুদ্ধিজীবী দিবস সাতক্ষীরা",
+      "photos": [
+        "images/gallery/2026-12-15-event-05/001.jpg",
+        "images/gallery/2026-12-15-event-05/002.jpg",
+        "images/gallery/2026-12-15-event-05/003.jpg",
+        "images/gallery/2026-12-15-event-05/004.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-15-event-04",
+      "date": "2026-12-15",
+      "title": "১৪ ডিসেম্বর, ২০২৬ শহিদ বুদ্ধিজীবী দিবস আরসি খুলনা – ১৪-১২-২৬ শহিদ বুদ্ধিজীবী দিবস শরণখোলা",
+      "photos": [
+        "images/gallery/2026-12-15-event-04/001.jpg",
+        "images/gallery/2026-12-15-event-04/002.jpg",
+        "images/gallery/2026-12-15-event-04/003.jpg",
+        "images/gallery/2026-12-15-event-04/004.jpg",
+        "images/gallery/2026-12-15-event-04/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-15-event-03",
+      "date": "2026-12-15",
+      "title": "১৪ ডিসেম্বর, ২০২৬ শহিদ বুদ্ধিজীবী দিবস আরসি খুলনা – ১৪-১২-২৬ শহিদ বুদ্ধিজীবী দিবস বাগেরহাট",
+      "photos": [
+        "images/gallery/2026-12-15-event-03/001.jpg",
+        "images/gallery/2026-12-15-event-03/002.jpg",
+        "images/gallery/2026-12-15-event-03/003.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-15-event-02",
+      "date": "2026-12-15",
+      "title": "১৪ ডিসেম্বর, ২০২৬ শহিদ বুদ্ধিজীবী দিবস আরসি খুলনা – ১৪-১২-২৬ শহিদ বুদ্ধিজীবী দিবস পাইকগাছা",
+      "photos": [
+        "images/gallery/2026-12-15-event-02/001.jpg",
+        "images/gallery/2026-12-15-event-02/002.jpg",
+        "images/gallery/2026-12-15-event-02/003.jpg",
+        "images/gallery/2026-12-15-event-02/004.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-15-event-01",
+      "date": "2026-12-15",
+      "title": "১৪ ডিসেম্বর, ২০২৬ শহিদ বুদ্ধিজীবী দিবস আরসি খুলনা – ১৪-১২-২৬ শহিদ বুদ্ধিজীবী দিবস খুলনা",
+      "photos": [
+        "images/gallery/2026-12-15-event-01/001.jpg",
+        "images/gallery/2026-12-15-event-01/002.jpg",
+        "images/gallery/2026-12-15-event-01/003.jpg",
+        "images/gallery/2026-12-15-event-01/004.jpg",
+        "images/gallery/2026-12-15-event-01/005.jpg",
+        "images/gallery/2026-12-15-event-01/006.jpg",
+        "images/gallery/2026-12-15-event-01/007.jpg",
+        "images/gallery/2026-12-15-event-01/008.jpg",
+        "images/gallery/2026-12-15-event-01/009.jpg",
+        "images/gallery/2026-12-15-event-01/010.jpg",
+        "images/gallery/2026-12-15-event-01/011.jpg",
+        "images/gallery/2026-12-15-event-01/012.jpg",
+        "images/gallery/2026-12-15-event-01/013.jpg",
+        "images/gallery/2026-12-15-event-01/014.jpg",
+        "images/gallery/2026-12-15-event-01/015.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-14-shaheed-buddhijibi-dibas",
+      "date": "2026-12-14",
+      "title": "শহিদ বুদ্ধিজীবী দিবস",
+      "photos": [
+        "images/gallery/2026-12-14-shaheed-buddhijibi-dibas/01-wreath.jpg",
+        "images/gallery/2026-12-14-shaheed-buddhijibi-dibas/02-flag.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-11-event-01",
+      "date": "2026-12-11",
+      "title": "11-12-2026 মহসিন স্কুল ক্লাস পরিদর্শন",
+      "photos": [
+        "images/gallery/2026-12-11-event-01/001.jpg",
+        "images/gallery/2026-12-11-event-01/002.jpg",
+        "images/gallery/2026-12-11-event-01/003.jpg",
+        "images/gallery/2026-12-11-event-01/004.jpg",
+        "images/gallery/2026-12-11-event-01/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-12-10-event-01",
+      "date": "2026-12-10",
+      "title": "৯.১২.২৬ তারিখ নৌবাহিনীর কর্মকর্তাদের সাথে নতুন প্রোগ্রাম চালুর বিষয়ে মতবিনিময় স্থান আঞ্চলিক কেন্দ্র",
+      "photos": [
+        "images/gallery/2026-12-10-event-01/001.jpg",
+        "images/gallery/2026-12-10-event-01/002.jpg",
+        "images/gallery/2026-12-10-event-01/003.jpg"
+      ]
+    },
+    {
+      "folder": "2026-11-19-event-01",
+      "date": "2026-11-19",
+      "title": "SOLAM  এর CO  মহোদয়ের সাথে Tourism and Hospitality management  প্রোগ্রামের স্টাডি সেন্টার খোলার বিষয়ে মতবিনিময় শেষে বাউবির ডায়রি প্রদানের মূহুর্তে",
+      "photos": [
+        "images/gallery/2026-11-19-event-01/001.jpg",
+        "images/gallery/2026-11-19-event-01/002.jpg",
+        "images/gallery/2026-11-19-event-01/003.jpg"
+      ]
+    },
+    {
+      "folder": "2026-11-18-event-01",
+      "date": "2026-11-18",
+      "title": "১৮-১১-২০২৬ তারিখের সমন্বয় সভার চিত্র",
+      "photos": [
+        "images/gallery/2026-11-18-event-01/001.jpg",
+        "images/gallery/2026-11-18-event-01/002.jpg",
+        "images/gallery/2026-11-18-event-01/003.jpg",
+        "images/gallery/2026-11-18-event-01/004.jpg",
+        "images/gallery/2026-11-18-event-01/005.jpg",
+        "images/gallery/2026-11-18-event-01/006.jpg",
+        "images/gallery/2026-11-18-event-01/007.jpg",
+        "images/gallery/2026-11-18-event-01/008.jpg"
+      ]
+    },
+    {
+      "folder": "2026-11-09-event-01",
+      "date": "2026-11-09",
+      "title": "(৯.১১.২০২৬) তারিখ ক্যাম্পাস পরিস্কার পরিচ্ছন্নতা কার্যক্রম",
+      "photos": [
+        "images/gallery/2026-11-09-event-01/001.jpg",
+        "images/gallery/2026-11-09-event-01/002.jpg",
+        "images/gallery/2026-11-09-event-01/003.jpg",
+        "images/gallery/2026-11-09-event-01/004.jpg",
+        "images/gallery/2026-11-09-event-01/005.jpg",
+        "images/gallery/2026-11-09-event-01/006.jpg"
+      ]
+    },
+    {
+      "folder": "2026-11-03-event-02",
+      "date": "2026-11-03",
+      "title": "বাউবি খুলনা আঞ্চলিক কেন্দ্রে ৩৪তম প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন 2026 (২৮ অক্টোবর) – SRC",
+      "photos": [
+        "images/gallery/2026-11-03-event-02/001.jpg",
+        "images/gallery/2026-11-03-event-02/002.jpg",
+        "images/gallery/2026-11-03-event-02/003.jpg",
+        "images/gallery/2026-11-03-event-02/004.jpg",
+        "images/gallery/2026-11-03-event-02/005.jpg",
+        "images/gallery/2026-11-03-event-02/006.jpg"
+      ]
+    },
+    {
+      "folder": "2026-11-03-event-01",
+      "date": "2026-11-03",
+      "title": "বাউবি খুলনা আঞ্চলিক কেন্দ্রে ৩৪তম প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন 2026 (২৮ অক্টোবর)",
+      "photos": [
+        "images/gallery/2026-11-03-event-01/001.jpg",
+        "images/gallery/2026-11-03-event-01/002.jpg",
+        "images/gallery/2026-11-03-event-01/003.jpg",
+        "images/gallery/2026-11-03-event-01/004.jpg",
+        "images/gallery/2026-11-03-event-01/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-27-event-01",
+      "date": "2026-10-27",
+      "title": "Principal NIOM এর সাথে মতবিনিময় (২৭-১০-২০২৬)",
+      "photos": [
+        "images/gallery/2026-10-27-event-01/001.jpg",
+        "images/gallery/2026-10-27-event-01/002.jpg",
+        "images/gallery/2026-10-27-event-01/003.jpg",
+        "images/gallery/2026-10-27-event-01/004.jpg",
+        "images/gallery/2026-10-27-event-01/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-16-event-01",
+      "date": "2026-10-16",
+      "title": "এইচএসসি নিশ-১ পরীক্ষা (১৬ অক্টোবর ২০২৬)",
+      "photos": [
+        "images/gallery/2026-10-16-event-01/001.jpg",
+        "images/gallery/2026-10-16-event-01/002.jpg",
+        "images/gallery/2026-10-16-event-01/003.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-13-event-01",
+      "date": "2026-10-13",
+      "title": "মাসিক সমন্বয় সভা (১৩  অক্টোবর ২০২৬)",
+      "photos": [
+        "images/gallery/2026-10-13-event-01/001.jpg",
+        "images/gallery/2026-10-13-event-01/002.jpg",
+        "images/gallery/2026-10-13-event-01/003.jpg",
+        "images/gallery/2026-10-13-event-01/004.jpg",
+        "images/gallery/2026-10-13-event-01/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-02-event-04",
+      "date": "2026-10-02",
+      "title": "বিএ এবং বিএসএস প্রোগ্রামে ভর্তি ব্যানার শরণখোলা সরকারি কলেজ স্টাডি সেন্টারে টানানো",
+      "photos": [
+        "images/gallery/2026-10-02-event-04/001.jpg",
+        "images/gallery/2026-10-02-event-04/002.jpg",
+        "images/gallery/2026-10-02-event-04/003.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-02-event-03",
+      "date": "2026-10-02",
+      "title": "ডেঙ্গু প্রতিরোধ ও পরিচ্ছন্নতা অভিযান কর্মসূচি (৩০ সেপ্টেম্বর ২০২৬)",
+      "photos": [
+        "images/gallery/2026-10-02-event-03/001.jpg",
+        "images/gallery/2026-10-02-event-03/002.jpg",
+        "images/gallery/2026-10-02-event-03/003.jpg",
+        "images/gallery/2026-10-02-event-03/004.jpg",
+        "images/gallery/2026-10-02-event-03/005.jpg",
+        "images/gallery/2026-10-02-event-03/006.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-02-event-02",
+      "date": "2026-10-02",
+      "title": "ডেঙ্গু প্রতিরোধ ও পরিচ্ছন্নতা অভিযান কর্মসূচি (SRC বাগেরহাট)",
+      "photos": [
+        "images/gallery/2026-10-02-event-02/001.jpg",
+        "images/gallery/2026-10-02-event-02/002.jpg",
+        "images/gallery/2026-10-02-event-02/003.jpg",
+        "images/gallery/2026-10-02-event-02/004.jpg",
+        "images/gallery/2026-10-02-event-02/005.jpg"
+      ]
+    },
+    {
+      "folder": "2026-10-02-event-01",
+      "date": "2026-10-02",
+      "title": "RD মোঃ ওয়াহিদুজ্জামান স্যারের বিদায় সংবর্ধনা (২৮ সেপ্টেম্বর ২০২৬)",
+      "photos": [
+        "images/gallery/2026-10-02-event-01/001.jpg",
+        "images/gallery/2026-10-02-event-01/002.jpg",
+        "images/gallery/2026-10-02-event-01/003.jpg",
+        "images/gallery/2026-10-02-event-01/004.jpg",
+        "images/gallery/2026-10-02-event-01/005.jpg",
+        "images/gallery/2026-10-02-event-01/006.jpg",
+        "images/gallery/2026-10-02-event-01/007.jpg",
+        "images/gallery/2026-10-02-event-01/008.jpg",
+        "images/gallery/2026-10-02-event-01/009.jpg",
+        "images/gallery/2026-10-02-event-01/010.jpg",
+        "images/gallery/2026-10-02-event-01/011.jpg",
+        "images/gallery/2026-10-02-event-01/012.jpg",
+        "images/gallery/2026-10-02-event-01/013.jpg",
+        "images/gallery/2026-10-02-event-01/014.jpg"
+      ]
+    },
+    {
+      "folder": "2026-07-08-event-01",
+      "date": "2026-07-08",
+      "title": "বৃক্ষরোপণ কর্মসূচী (১৬ জুন ২০২৬)",
+      "photos": [
+        "images/gallery/2026-07-08-event-01/001.jpg",
+        "images/gallery/2026-07-08-event-01/002.jpg",
+        "images/gallery/2026-07-08-event-01/003.jpg",
+        "images/gallery/2026-07-08-event-01/004.jpg",
+        "images/gallery/2026-07-08-event-01/005.jpg",
+        "images/gallery/2026-07-08-event-01/006.jpg",
+        "images/gallery/2026-07-08-event-01/007.jpg",
+        "images/gallery/2026-07-08-event-01/008.jpg",
+        "images/gallery/2026-07-08-event-01/009.jpg",
+        "images/gallery/2026-07-08-event-01/010.jpg",
+        "images/gallery/2026-07-08-event-01/011.jpg",
+        "images/gallery/2026-07-08-event-01/012.jpg",
+        "images/gallery/2026-07-08-event-01/013.jpg",
+        "images/gallery/2026-07-08-event-01/014.jpg"
       ]
     }
   ]
